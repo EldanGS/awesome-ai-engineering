@@ -277,6 +277,7 @@ Free courses, learning paths and official tutorials from FAANG, Big Tech and the
 
 ## Evaluation, Observability and Guardrails
 
+- [NeoMundi Station: n8n tool-failure experiment](https://station.neomundi.org/agentic-mission-001.html?lang=en) - Follow a public n8n experiment from a simulated tool outcome to the independently verifiable model-observation receipt.
 - [Your AI product needs evals](https://hamel.dev/blog/posts/evals/) - Hamel Husain's practical guide to building evaluation systems.
 - [What we learned from a year of building with LLMs](https://applied-llms.org/) - Practitioner lessons on evals, RAG and operating LLM products.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - CLI and CI tool for testing prompts, RAG and agents plus LLM red teaming.
